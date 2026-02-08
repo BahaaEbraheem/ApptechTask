@@ -1,0 +1,108 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/08/2026 22:05:45 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "ApptechTask.Application": {
+      "path": "src/ApptechTask.Application/ApptechTask.Application.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.Application.Tests": {
+      "path": "test/ApptechTask.Application.Tests/ApptechTask.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.Domain.Shared": {
+      "path": "src/ApptechTask.Domain.Shared/ApptechTask.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.Application.Contracts": {
+      "path": "src/ApptechTask.Application.Contracts/ApptechTask.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.HttpApi": {
+      "path": "src/ApptechTask.HttpApi/ApptechTask.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.HttpApi.Client": {
+      "path": "src/ApptechTask.HttpApi.Client/ApptechTask.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.Web": {
+      "path": "src/ApptechTask.Web/ApptechTask.Web.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.Web.Tests": {
+      "path": "test/ApptechTask.Web.Tests/ApptechTask.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.EntityFrameworkCore.Tests": {
+      "path": "test/ApptechTask.EntityFrameworkCore.Tests/ApptechTask.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.EntityFrameworkCore": {
+      "path": "src/ApptechTask.EntityFrameworkCore/ApptechTask.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.TestBase": {
+      "path": "test/ApptechTask.TestBase/ApptechTask.TestBase.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.Domain.Tests": {
+      "path": "test/ApptechTask.Domain.Tests/ApptechTask.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/ApptechTask.HttpApi.Client.ConsoleTestApp/ApptechTask.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "ApptechTask.DbMigrator": {
+      "path": "src/ApptechTask.DbMigrator/ApptechTask.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "ApptechTask.Domain": {
+      "path": "src/ApptechTask.Domain/ApptechTask.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

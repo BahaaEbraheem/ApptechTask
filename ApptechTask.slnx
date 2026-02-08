@@ -1,0 +1,24 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ApptechTask.Domain/ApptechTask.Domain.csproj" />
+        <Project Path="src/ApptechTask.Application/ApptechTask.Application.csproj" />
+        <Project Path="src/ApptechTask.EntityFrameworkCore/ApptechTask.EntityFrameworkCore.csproj" />
+        <Project Path="src/ApptechTask.Web/ApptechTask.Web.csproj" />
+        <Project Path="src/ApptechTask.Domain.Shared/ApptechTask.Domain.Shared.csproj" />
+        <Project Path="src/ApptechTask.Application.Contracts/ApptechTask.Application.Contracts.csproj" />
+        <Project Path="src/ApptechTask.HttpApi/ApptechTask.HttpApi.csproj" />
+        <Project Path="src/ApptechTask.HttpApi.Client/ApptechTask.HttpApi.Client.csproj" />
+        <Project Path="src/ApptechTask.DbMigrator/ApptechTask.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ApptechTask.Application.Tests/ApptechTask.Application.Tests.csproj" />
+        <Project Path="test/ApptechTask.Web.Tests/ApptechTask.Web.Tests.csproj" />
+        <Project Path="test/ApptechTask.EntityFrameworkCore.Tests/ApptechTask.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ApptechTask.TestBase/ApptechTask.TestBase.csproj" />
+        <Project Path="test/ApptechTask.Domain.Tests/ApptechTask.Domain.Tests.csproj" />
+        <Project Path="test/ApptechTask.HttpApi.Client.ConsoleTestApp/ApptechTask.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
